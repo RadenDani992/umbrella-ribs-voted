@@ -4,8 +4,8 @@ import os
 
 LINE = (
     "I flipped outside your 9am meeting because you tilted me into the "
-    "gust to save your hair, and my eight ribs voted unanimously that "
-    "your fringe was not a structural priority."
+    "gust to save your hair, and my ribs voted 8-0 that your fringe "
+    "was not a structural priority."
 )
 
 
