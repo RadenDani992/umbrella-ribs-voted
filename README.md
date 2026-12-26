@@ -7,8 +7,8 @@
 Entry for the make.fun bounty
 [Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse](https://make.fun/bounty/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1):
 one sentence, 200 characters or fewer, in the umbrella's own shameless
-voice — it flipped outside a 9am meeting because its eight ribs voted
-unanimously that the owner's fringe was not a structural priority.
+voice — it flipped outside a 9am meeting because its ribs voted 8-0
+that the owner's fringe was not a structural priority.
 
 ## Run
 
